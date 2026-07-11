@@ -244,6 +244,26 @@ Visualisations include:
 
 ---
 
+# Sample Visualisations
+
+## Listings by Room Type
+
+![Listings by Room Type](reports/figures/figure_1_listings_by_room_type.png)
+
+---
+
+## Price Distribution
+
+![Price Distribution](reports/figures/figure_2_price_distribution.png)
+
+---
+
+## Median Price by Neighbourhood
+
+![Median Price by Neighbourhood](reports/figures/figure_4_median_price_by_neighbourhood.png)
+
+---
+
 # Statistical Analysis
 
 Two business hypotheses were tested.

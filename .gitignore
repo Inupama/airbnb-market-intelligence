@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Database
+database/*.duckdb
+
+# Raw datasets
+data/raw/
+
+# VS Code (optional)
+.vscode/

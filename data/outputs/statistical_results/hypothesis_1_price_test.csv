@@ -1,0 +1,2 @@
+hypothesis,test,group_1,group_1_n,group_1_median,group_2,group_2_n,group_2_median,u_statistic,p_value,effect_size,effect_size_label,decision_at_5_pct
+Entire homes have higher prices than private rooms,One-sided Mann-Whitney U,Entire home/apt,4771,331.0,Private room,1559,172.33,6284933.0,0.0,0.6899549058219903,Large,Reject H0

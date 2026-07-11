@@ -1,0 +1,4 @@
+host_status,listing_count,average_price,median_price,average_rating,average_review_count,occupancy_proxy_pct
+Non-superhost,8513,371.32,314.0,4.85,30.57,77.43
+Superhost,1714,285.48,228.24,4.86,179.5,62.54
+Unknown,142,149.99,140.25,4.67,56.27,29.49

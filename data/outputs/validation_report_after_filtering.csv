@@ -1,0 +1,26 @@
+dataset,rule_name,description,failed_rows,total_rows,status,severity,failure_rate_percentage
+listings,listing_id_not_null,Listing ID must not be null.,0,10369,PASS,Error,0.0
+listings,listing_id_unique,Each listing ID must be unique.,0,10369,PASS,Error,0.0
+listings,price_non_negative,Listing price must not be negative.,0,10369,PASS,Error,0.0
+listings,latitude_valid_range,Latitude must be between -90 and 90.,0,10369,PASS,Error,0.0
+listings,longitude_valid_range,Longitude must be between -180 and 180.,0,10369,PASS,Error,0.0
+listings,accommodates_positive,The number of accommodated guests should be greater than zero.,0,10369,PASS,Error,0.0
+listings,availability_30_valid_range,Availability 30 must be between 0 and 30.,0,10369,PASS,Error,0.0
+listings,availability_60_valid_range,Availability 60 must be between 0 and 60.,0,10369,PASS,Error,0.0
+listings,availability_90_valid_range,Availability 90 must be between 0 and 90.,0,10369,PASS,Error,0.0
+listings,availability_365_valid_range,Availability 365 must be between 0 and 365.,0,10369,PASS,Error,0.0
+listings,review_score_valid_range,Review score must be between 0 and 5. Missing values are allowed.,0,10369,PASS,Error,0.0
+listings,room_type_not_null,Room type should not be null.,0,10369,PASS,Warning,0.0
+listings,neighbourhood_not_null,Cleaned neighbourhood should not be null.,0,10369,PASS,Warning,0.0
+calendar,calendar_listing_id_not_null,Calendar listing ID must not be null.,0,3784685,PASS,Error,0.0
+calendar,calendar_date_not_null,Calendar date must not be null.,0,3784685,PASS,Error,0.0
+calendar,calendar_composite_key_unique,The combination of listing_id and date must be unique.,0,3784685,PASS,Error,0.0
+calendar,calendar_availability_valid,"Availability must be True, False, or null.",0,3784685,PASS,Error,0.0
+calendar,calendar_listing_id_exists,Every calendar listing_id should exist in the listings dataset.,0,3784685,PASS,Error,0.0
+reviews,review_id_not_null,Review ID must not be null.,0,536114,PASS,Error,0.0
+reviews,review_id_unique,Each review ID must be unique.,0,536114,PASS,Error,0.0
+reviews,review_listing_id_not_null,Review listing ID must not be null.,0,536114,PASS,Error,0.0
+reviews,review_date_not_null,Review date must not be null.,0,536114,PASS,Warning,0.0
+reviews,review_listing_id_exists,Every review listing_id should exist in the listings dataset.,0,536114,PASS,Error,0.0
+neighbourhoods,neighbourhood_not_null,Neighbourhood name must not be null.,0,22,PASS,Error,0.0
+neighbourhoods,neighbourhood_key_unique,Neighbourhood lookup keys must be unique.,0,22,PASS,Error,0.0

@@ -1,0 +1,5 @@
+room_type,listing_count,weekend_availability_pct,weekday_availability_pct,weekend_occupancy_proxy_difference_pct
+Entire home/apt,8489,21.38,21.31,-0.08
+Private room,1833,43.49,44.98,1.49
+Hotel room,26,75.81,75.57,-0.25
+Shared room,21,78.3,77.45,-0.85

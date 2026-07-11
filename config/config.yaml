@@ -1,0 +1,14 @@
+project:
+  city: amsterdam
+
+paths:
+  raw_data: data/raw/amsterdam
+  processed_data: data/processed
+  outputs: data/outputs
+  database: database/airbnb.duckdb
+
+files:
+  listings: listings.csv.gz
+  calendar: calendar.csv.gz
+  reviews: reviews.csv.gz
+  neighbourhoods: neighbourhoods.csv

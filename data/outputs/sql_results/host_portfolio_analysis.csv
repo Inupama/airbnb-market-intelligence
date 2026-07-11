@@ -1,0 +1,5 @@
+host_portfolio_segment,listing_count,host_count,average_price,median_price,average_rating,occupancy_proxy_pct
+Single-listing host,8509,8509,371.03,318.0,4.88,79.15
+Small portfolio: 2-5,1309,537,274.81,202.06,4.76,56.04
+Medium portfolio: 6-20,483,55,276.36,209.0,4.65,43.6
+Large portfolio: 21+,68,3,189.38,151.0,4.54,38.87

@@ -6,6 +6,16 @@ A modular end to end data engineering pipeline built using the **Inside Airbnb A
 
 ---
 
+# Main Deliverables
+
+- [Final Assessment Report](reports/final_report.pdf)
+- [Analytical SQL Queries](sql/analytical_queries.sql)
+- [Data Dictionary](docs/data_dictionary.md)
+- [Engineering Decision Log](docs/decision_log.md)
+- [AI Usage Disclosure](docs/ai_usage_disclosure.md)
+
+---
+
 # Project Overview
 
 The objective of this project is to design and implement a reproducible ETL pipeline capable of transforming raw Airbnb data into an analytical dataset suitable for business intelligence and decision-making.
@@ -57,7 +67,7 @@ The project demonstrates practical data engineering skills including:
 # Project Structure
 
 ```text
-airbnb-market intelligence/
+airbnb-market-intelligence/
 
 ├── config/
 │   └── config.yaml
@@ -104,11 +114,68 @@ airbnb-market intelligence/
 
 ---
 
+# Scope Summary
+
+## Completed Work
+
+- Configuration driven data ingestion
+- Data profiling and familiarisation
+- Data cleaning and standardisation
+- Automated data quality validation
+- Referential integrity filtering
+- Feature engineering
+- Parquet output generation
+- DuckDB analytical database
+- Reusable SQL analysis
+- Exploratory Data Analysis
+- Statistical hypothesis testing
+- Technical documentation
+- AI usage disclosure
+- Final PDF report
+
+## Incomplete or Deprioritised Work
+
+The following optional areas were not completed:
+
+- Multiple city comparison
+- Machine learning price prediction
+- Natural language processing of reviews
+- Cloud deployment
+- Docker containerisation
+- Interactive dashboard
+- Workflow orchestration using Airflow or Prefect
+
+Due to the limited assessment timeframe and competing work commitments, the optional components were not completed. Priority was given to delivering a stable, reproducible, and well documented core data engineering pipeline, together with meaningful SQL, EDA, and statistical analysis.
+
+---
+
+# Recommended Review Order
+
+For the clearest review experience, the project artifacts should be reviewed in the following order:
+
+1. `README.md` - Project overview, setup instructions, scope, and key findings
+2. `reports/final_report.pdf` - Full technical and business report
+3. `src/pipeline.py` - End to end ETL pipeline entry point
+4. `src/ingest.py` - Configuration driven ingestion logic
+5. `src/clean.py` - Data cleaning and standardisation
+6. `src/validate.py` - Automated data quality checks
+7. `src/transform.py` - Feature engineering and analytical summaries
+8. `sql/analytical_queries.sql` - Reusable business oriented SQL queries
+9. `notebooks/01_data_familiarisation.ipynb`
+10. `notebooks/02_eda.ipynb`
+11. `notebooks/03_statistical_analysis.ipynb`
+12. `docs/decision_log.md`
+13. `docs/assumptions.md`
+14. `docs/data_dictionary.md`
+15. `docs/ai_usage_disclosure.md`
+
+---
+
 # Dataset
 
 **Source**
 
-Inside Airbnb
+[Inside Airbnb](https://insideairbnb.com/get-the-data/)
 
 **City**
 
@@ -308,7 +375,7 @@ Not supported by the selected dataset.
 ## 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Inupama/airbnb-market-intelligence.git
 cd airbnb-market-intelligence
 ```
 
@@ -400,6 +467,15 @@ Additional project documentation is available in the `docs/` directory.
 - Decision Log
 - Assumptions
 - AI Usage Disclosure
+
+---
+
+# Security and Privacy
+
+- No API keys, passwords, access tokens, or credentials are included in this repository.
+- Raw personal information is not used in the final analysis.
+- Host and reviewer names are excluded from analytical outputs and business recommendations.
+- The `.gitignore` file prevents local environments, raw datasets, cache files, and database files from being committed accidentally.
 
 ---
 
